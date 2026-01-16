@@ -168,7 +168,7 @@ namespace SteamAutoCrack.Core.Utils
 
                 foreach (var path in pathsList)
                 {
-                    var fullPath = Path.Combine(path, "x86", "7z.dll");
+                    var fullPath = Path.Combine(path, "x64", "7z.dll");
                     if (File.Exists(fullPath))
                     {
                         dllPath = fullPath;
